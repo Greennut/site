@@ -534,5 +534,8 @@
       }
       renderCustomLinks();
     </script>
+  <textarea id="exportBox" readonly style="position:fixed;top:10px;left:10px;width:90%;height:200px;z-index:99999;background:#fff;color:#000;border:2px solid #000;font-size:12px;"></textarea>
+<script>document.getElementById('exportBox').value = JSON.stringify(localStorage);</script>
+    
   </body>
 </html>
